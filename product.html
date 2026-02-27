@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Détail Produit — Wassim's Trumpet</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🎺</span>
+      Wassim's Trumpet
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="catalog.html">Catalogue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html">
+        <button class="cart-btn">
+          🛒 Panier
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+      </a>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="page-hero">
+    <div class="breadcrumb">
+      <a href="index.html">Accueil</a>
+      <span class="sep">›</span>
+      <a href="catalog.html">Catalogue</a>
+      <span class="sep">›</span>
+      <span class="current" id="breadcrumb-name">Produit</span>
+    </div>
+  </div>
+
+  <!-- PRODUCT DETAIL -->
+  <div class="product-detail container">
+
+    <!-- Gallery -->
+    <div class="product-gallery">
+      <div class="product-main-image" id="main-image">
+        <span id="main-emoji" style="font-size:9rem;filter:drop-shadow(0 0 30px rgba(212,175,55,0.4))">🎺</span>
+      </div>
+      <div class="product-thumbs" id="thumbs">
+        <div class="thumb active" onclick="selectView('front')">🎺</div>
+        <div class="thumb" onclick="selectView('side')">🎺</div>
+        <div class="thumb" onclick="selectView('detail')">✨</div>
+        <div class="thumb" onclick="selectView('case')">🎒</div>
+      </div>
+    </div>
+
+    <!-- Info -->
+    <div class="product-details-info">
+      <div class="product-category" id="detail-category">Jazz / Professionnel</div>
+      <h1 id="detail-name">Bach Stradivarius 37</h1>
+
+      <div class="product-rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-count">4.9 / 5 — (127 avis)</span>
+      </div>
+
+      <div class="product-detail-price">
+        <span id="detail-price">2 490 €</span>
+        <span class="old" id="detail-old-price"></span>
+      </div>
+
+      <p class="product-detail-desc" id="detail-desc">
+        La Bach Stradivarius modèle 37 est la trompette préférée des jazzmen professionnels depuis des décennies.
+        Son alliage de laiton jaune avec perce ML (Medium-Large) offre un équilibre parfait entre chaleur et projection.
+        La valve Monel plaquée argent garantit une intonation d'une précision absolue, note après note.
+        Idéale sur scène comme en studio, elle est livrée avec embouchure Bach 3C et étui deluxe.
+      </p>
+
+      <!-- Specs -->
+      <div class="product-specs">
+        <div class="spec-item">
+          <span class="spec-label">Perce</span>
+          <span class="spec-value">ML — 11.65 mm</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Matériau</span>
+          <span class="spec-value">Laiton jaune</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Finition</span>
+          <span class="spec-value">Vernis clair</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Cloche</span>
+          <span class="spec-value">Ø 123 mm</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Niveau</span>
+          <span class="spec-value">Professionnel</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">Livraison</span>
+          <span class="spec-value">Offerte</span>
+        </div>
+      </div>
+
+      <!-- Quantity -->
+      <label style="font-size:.85rem;color:var(--text-muted);margin-bottom:.5rem;display:block;">Quantité</label>
+      <div class="quantity-selector">
+        <button class="qty-btn" onclick="changeQty(-1)">−</button>
+        <input type="number" class="qty-input" id="qty" value="1" min="1" max="10" />
+        <button class="qty-btn" onclick="changeQty(1)">+</button>
+      </div>
+
+      <!-- Actions -->
+      <div class="product-actions">
+        <button class="btn btn-primary" style="flex:1;" onclick="addToCartDetail()">
+          🛒 Ajouter au Panier
+        </button>
+        <button class="wishlist-btn" title="Ajouter aux favoris" onclick="toggleWishlist(this)">♡</button>
+      </div>
+
+      <button class="btn btn-outline" style="width:100%;margin-bottom:1.5rem;" onclick="buyNow()">
+        ⚡ Acheter Maintenant
+      </button>
+
+      <!-- Guarantees -->
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;display:flex;flex-direction:column;gap:.75rem;">
+        <div style="display:flex;align-items:center;gap:.75rem;font-size:.88rem;color:var(--text-muted);">
+          <span>🛡️</span> <span>Garantie constructeur <strong style="color:var(--text)">2 ans</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem;font-size:.88rem;color:var(--text-muted);">
+          <span>🚚</span> <span>Livraison offerte — <strong style="color:var(--text)">3-5 jours ouvrés</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem;font-size:.88rem;color:var(--text-muted);">
+          <span>🔄</span> <span>Retours gratuits sous <strong style="color:var(--text)">30 jours</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem;font-size:.88rem;color:var(--text-muted);">
+          <span>💳</span> <span>Paiement <strong style="color:var(--text)">100% sécurisé</strong> — CB, Virement, PayPal</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RELATED PRODUCTS -->
+  <section class="catalog-section" style="padding-top:3rem;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">✦ Vous Aimerez Aussi</span>
+        <h2>Produits Similaires</h2>
+        <div class="gold-divider"></div>
+      </div>
+      <div class="products-grid">
+        <div class="product-card" data-category="jazz" data-product-id="4"
+             data-product='{"id":4,"name":"Conn Vintage One","price":3200,"emoji":"🎺","category":"Jazz"}'>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Jazz / Haut de Gamme</div>
+            <h3 class="product-name">Conn Vintage One</h3>
+            <p class="product-desc-short">Son vintage authentique, plaqué argent bruni.</p>
+            <div class="product-footer">
+              <div class="product-price">3 200 €</div>
+              <button class="add-cart-btn" data-add-cart>+</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card" data-category="jazz" data-product-id="9"
+             data-product='{"id":9,"name":"Sourdine Jazz Cup","price":45,"emoji":"🔇","category":"Accessoires"}'>
+          <div class="product-image"><span class="trumpet-emoji" style="font-size:3.5rem;">🔇</span></div>
+          <div class="product-info">
+            <div class="product-category">Accessoires / Jazz</div>
+            <h3 class="product-name">Sourdine Jazz Cup</h3>
+            <p class="product-desc-short">Pour ce son Harmon si reconnaissable des clubs de jazz.</p>
+            <div class="product-footer">
+              <div class="product-price">45 €</div>
+              <button class="add-cart-btn" data-add-cart>+</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card" data-category="accessoires" data-product-id="8"
+             data-product='{"id":8,"name":"Étui Cuir Premium","price":189,"emoji":"🎒","category":"Accessoires"}'>
+          <div class="product-image"><span class="trumpet-emoji" style="font-size:3.5rem;">🎒</span></div>
+          <div class="product-info">
+            <div class="product-category">Accessoires / Protection</div>
+            <h3 class="product-name">Étui Cuir Premium</h3>
+            <p class="product-desc-short">Étui en cuir véritable avec intérieur velours bordeaux.</p>
+            <div class="product-footer">
+              <div class="product-price">189 €</div>
+              <button class="add-cart-btn" data-add-cart>+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo"><span class="logo-icon">🎺</span> Wassim's Trumpet</div>
+        <p>Depuis 2009, nous mettons notre passion de la trompette au service des musiciens français.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="catalog.html">Catalogue</a></li>
+          <li><a href="cart.html">Panier</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Catégories</h4>
+        <ul>
+          <li><a href="catalog.html">Jazz & Blues</a></li>
+          <li><a href="catalog.html">Classique</a></li>
+          <li><a href="catalog.html">Débutants</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Livraison</a></li>
+          <li><a href="#">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>Wassim's Trumpet</span>. Tous droits réservés.</p>
+      <p>Fait avec <span>♪</span> et passion musicale.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container"></div>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Product data store
+    const PRODUCTS = {
+      1: { id:1, name:"Bach Stradivarius 37", price:2490, oldPrice:null, category:"Jazz / Professionnel", emoji:"🎺",
+           desc:"La Bach Stradivarius modèle 37 est la trompette préférée des jazzmen professionnels depuis des décennies. Son alliage de laiton jaune avec perce ML (Medium-Large) offre un équilibre parfait entre chaleur et projection. La valve Monel plaquée argent garantit une intonation d'une précision absolue, note après note. Idéale sur scène comme en studio, elle est livrée avec embouchure Bach 3C et étui deluxe.",
+           specs:{Perce:"ML — 11.65 mm", Matériau:"Laiton jaune", Finition:"Vernis clair", Cloche:"Ø 123 mm", Niveau:"Professionnel", Livraison:"Offerte"} },
+      2: { id:2, name:"Yamaha YTR-8335", price:1890, oldPrice:2100, category:"Classique / Orchestre", emoji:"🎺",
+           desc:"Précision japonaise pour les orchestres philharmoniques. Intonation parfaite, projection exceptionnelle et finition argentée. Conçue pour les exigences de la scène classique la plus sélective. Valve en acier inoxydable Yamaha, cloche en laiton argenté. Livrée avec embouchure Yamaha 14A4a.",
+           specs:{Perce:"M — 11.30 mm", Matériau:"Laiton argenté", Finition:"Plaqué argent", Cloche:"Ø 124 mm", Niveau:"Professionnel", Livraison:"Offerte"} },
+      3: { id:3, name:"Jupiter JTR500", price:390, oldPrice:490, category:"Débutant / Initiation", emoji:"🎺",
+           desc:"L'allié idéal pour débuter la trompette. Corps en laiton robuste, finition laquée or, valve en monel. Ergonomie étudiée pour les jeunes musiciens. Livrée avec embouchure Jupiter 7C, étui rectangulaire rembourré et livret de démarrage.",
+           specs:{Perce:"Standard", Matériau:"Laiton laqué", Finition:"Laque or", Cloche:"Ø 119 mm", Niveau:"Débutant", Livraison:"Offerte"} },
+      4: { id:4, name:"Conn Vintage One", price:3200, oldPrice:null, category:"Jazz / Haut de Gamme", emoji:"🎺",
+           desc:"Son vintage authentique, plaqué argent bruni. L'instrument des clubs de jazz parisiens de légende. Conçue en hommage aux instruments des années 50, elle offre ce grain sonore chaud et légèrement voilé que les jazzmen recherchent. Fabriquée artisanalement aux USA.",
+           specs:{Perce:"L — 11.73 mm", Matériau:"Laiton argenté bruni", Finition:"Argent mat", Cloche:"Ø 124 mm", Niveau:"Expert", Livraison:"Offerte"} },
+      5: { id:5, name:"Schilke B5", price:2850, oldPrice:null, category:"Classique / Solo", emoji:"🎺",
+           desc:"Fabriquée à la main à Chicago depuis 1956. Timbre cristallin idéal pour les récitals et la musique de chambre. Le choix de Maurice André et de nombreux solistes internationaux. Chaque instrument est testé personnellement avant expédition.",
+           specs:{Perce:"ML — 11.65 mm", Matériau:"Laiton rose", Finition:"Vernis clair", Cloche:"Ø 124 mm", Niveau:"Expert", Livraison:"Offerte"} },
+      6: { id:6, name:"King Super 20 (1965)", price:1600, oldPrice:null, category:"Vintage / Collection", emoji:"🎺",
+           desc:"Pièce de collection entièrement révisée par nos luthiers. Utilisée par les grands jazzmen des années 60. Corps en laiton argenté d'époque, valves remplacées et régulées. Livrée avec étui vintage d'origine. Un investissement sonore et patrimonial.",
+           specs:{Perce:"ML", Matériau:"Laiton argenté", Finition:"Argent d'époque", Cloche:"Ø 122 mm", Niveau:"Avancé", Livraison:"Assurée"} },
+      7: { id:7, name:"Yamaha YTR-2330", price:650, oldPrice:null, category:"Débutant / Intermédiaire", emoji:"🎺",
+           desc:"La référence entrée de gamme Yamaha. Ergonomie soignée et facilité de jeu pour les conservatoires. Intonation fiable, valve en monel, finition laque brillante. Le choix des professeurs de conservatoire pour leurs élèves.",
+           specs:{Perce:"Standard", Matériau:"Laiton laqué", Finition:"Laque dorée", Cloche:"Ø 122 mm", Niveau:"Intermédiaire", Livraison:"Offerte"} },
+      8: { id:8, name:"Étui Cuir Premium", price:189, oldPrice:null, category:"Accessoires / Protection", emoji:"🎒",
+           desc:"Étui en cuir véritable avec intérieur velours bordeaux. Protection absolue pour vos tournées. Poignée renforcée, fermetures YKK, compartiment pour accessoires. Compatible avec toutes les trompettes standard.",
+           specs:{Matériau:"Cuir véritable", Intérieur:"Velours bordeaux", Fermetures:"YKK", Poids:"1.2 kg", Garantie:"1 an", Livraison:"Offerte"} },
+      9: { id:9, name:"Sourdine Jazz Cup", price:45, oldPrice:null, category:"Accessoires / Jazz", emoji:"🔇",
+           desc:"Sourdine cup professionnelle en aluminium anodisé. Pour ce son Harmon si reconnaissable des clubs de jazz. Compatible avec toutes les trompettes Sib. Finition anodisée dorée.",
+           specs:{Matériau:"Aluminium anodisé", Couleur:"Doré", Compatibilité:"Trompettes Sib", Poids:"180g", Livraison:"Offerte"} }
+    };
+
+    function formatPrice(p) {
+      return p.toLocaleString('fr-FR') + ' €';
+    }
+
+    function loadProduct() {
+      const params = new URLSearchParams(window.location.search);
+      const id = parseInt(params.get('id')) || 1;
+      const p = PRODUCTS[id];
+      if (!p) return;
+
+      document.title = `${p.name} — Wassim's Trumpet`;
+      document.getElementById('breadcrumb-name').textContent = p.name;
+      document.getElementById('detail-category').textContent = p.category;
+      document.getElementById('detail-name').textContent = p.name;
+      document.getElementById('detail-price').textContent = formatPrice(p.price);
+      document.getElementById('detail-desc').textContent = p.desc;
+      document.getElementById('main-emoji').textContent = p.emoji;
+
+      if (p.oldPrice) {
+        document.getElementById('detail-old-price').textContent = formatPrice(p.oldPrice);
+      }
+
+      // Specs
+      const specsEl = document.querySelector('.product-specs');
+      specsEl.innerHTML = '';
+      Object.entries(p.specs).forEach(([k, v]) => {
+        specsEl.innerHTML += `
+          <div class="spec-item">
+            <span class="spec-label">${k}</span>
+            <span class="spec-value">${v}</span>
+          </div>`;
+      });
+
+      // Store current product for cart
+      window._currentProduct = p;
+    }
+
+    function changeQty(delta) {
+      const input = document.getElementById('qty');
+      input.value = Math.max(1, Math.min(10, parseInt(input.value) + delta));
+    }
+
+    function addToCartDetail() {
+      if (!window._currentProduct) return;
+      const qty = parseInt(document.getElementById('qty').value) || 1;
+      CartManager.addItem({ ...window._currentProduct, qty });
+    }
+
+    function buyNow() {
+      addToCartDetail();
+      setTimeout(() => window.location.href = 'cart.html', 500);
+    }
+
+    function toggleWishlist(btn) {
+      const isWished = btn.textContent === '♥';
+      btn.textContent = isWished ? '♡' : '♥';
+      btn.style.color = isWished ? '' : '#c0392b';
+      showToast(isWished ? 'Retiré des favoris' : '❤️ Ajouté aux favoris !', isWished ? 'info' : 'success');
+    }
+
+    function selectView(view) {
+      document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+      event.currentTarget.classList.add('active');
+    }
+
+    document.addEventListener('DOMContentLoaded', loadProduct);
+  </script>
+</body>
+</html>

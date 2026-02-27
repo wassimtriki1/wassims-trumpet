@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wassim's Trumpet – La référence française de la trompette d'exception. Instruments professionnels pour jazzmen, classiques et débutants." />
+  <title>Wassim's Trumpet — L'Âme du Jazz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🎺</span>
+      Wassim's Trumpet
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="catalog.html">Catalogue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="cart.html">
+        <button class="cart-btn">
+          🛒 Panier
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+      </a>
+      <div class="hamburger" role="button" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg-notes"></div>
+    <div class="hero-content">
+
+      <div class="hero-text">
+        <div class="badge">✦ Instruments d'Exception</div>
+        <h1 class="hero-title">
+          Chaque Note est<br>
+          <span class="highlight">une Histoire</span>
+        </h1>
+        <p class="hero-slogan">
+          "Là où l'or rencontre l'air, la magie commence."
+        </p>
+        <p class="hero-desc">
+          Des trompettes forgées pour les grands esprits musicaux. Du jazz envoûtant
+          aux scènes classiques, trouvez l'instrument qui porte votre voix dans
+          l'éternité.
+        </p>
+        <div class="hero-btns">
+          <a href="catalog.html" class="btn btn-primary">Découvrir le Catalogue →</a>
+          <a href="contact.html" class="btn btn-outline">Nous Contacter</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-value" data-count="500" data-suffix="+">0+</div>
+            <div class="stat-label">Instruments vendus</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="15" data-suffix=" ans">0 ans</div>
+            <div class="stat-label">D'expérience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="98" data-suffix="%">0%</div>
+            <div class="stat-label">Clients satisfaits</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-trumpet-display">
+          <div class="trumpet-card-hero">
+            <span class="trumpet-emoji-hero">🎺</span>
+            <div class="featured-badge">⭐ Best-Seller</div>
+            <h3>Bach Stradivarius 37</h3>
+            <p style="color:var(--text-muted);font-size:.85rem;margin-bottom:.75rem;">
+              Le choix des légendes du jazz
+            </p>
+            <div class="price">2 490 €</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FEATURES BAND
+  ═══════════════════════════════════════ -->
+  <div class="features-band">
+    <div class="features-grid">
+      <div class="feature-item">
+        <span class="feature-icon">🚚</span>
+        <div class="feature-text">
+          <strong>Livraison offerte</strong>
+          <span>Dès 500 € d'achat</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🛡️</span>
+        <div class="feature-text">
+          <strong>Garantie 2 ans</strong>
+          <span>Sur tous nos instruments</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🔄</span>
+        <div class="feature-text">
+          <strong>Retour 30 jours</strong>
+          <span>Satisfait ou remboursé</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🎼</span>
+        <div class="feature-text">
+          <strong>Conseil expert</strong>
+          <span>Par nos musiciens</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       FEATURED PRODUCTS
+  ═══════════════════════════════════════ -->
+  <section class="catalog-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">✦ Sélection</span>
+        <h2>Nos Trompettes Phares</h2>
+        <div class="gold-divider"></div>
+        <p>Une curation d'instruments d'exception, choisis par nos experts musicaux pour leur sonorité et leur prestance.</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card"
+             data-category="jazz"
+             data-product-id="1"
+             data-product='{"id":1,"name":"Bach Stradivarius 37","price":2490,"emoji":"🎺","category":"Jazz"}'>
+          <span class="product-badge badge-bestseller">Best-seller</span>
+          <div class="product-image">
+            <span class="trumpet-emoji">🎺</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Jazz / Professionnel</div>
+            <h3 class="product-name">Bach Stradivarius 37</h3>
+            <p class="product-desc-short">La référence absolue du jazz. Alliage d'argent et de laiton pour un son chaud et profond.</p>
+            <div class="product-footer">
+              <div class="product-price">2 490 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card"
+             data-category="classique"
+             data-product-id="2"
+             data-product='{"id":2,"name":"Yamaha YTR-8335","price":1890,"emoji":"🎺","category":"Classique"}'>
+          <span class="product-badge badge-new">Nouveau</span>
+          <div class="product-image">
+            <span class="trumpet-emoji">🎺</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Classique / Orchestre</div>
+            <h3 class="product-name">Yamaha YTR-8335</h3>
+            <p class="product-desc-short">Précision japonaise pour les orchestres philharmoniques. Intonation parfaite et projetion exceptionnelle.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="old-price">2 100 €</span>
+                1 890 €
+              </div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card"
+             data-category="debutant"
+             data-product-id="3"
+             data-product='{"id":3,"name":"Jupiter JTR500","price":390,"emoji":"🎺","category":"Débutant"}'>
+          <span class="product-badge badge-promo">Promo</span>
+          <div class="product-image">
+            <span class="trumpet-emoji">🎺</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Débutant / Initiation</div>
+            <h3 class="product-name">Jupiter JTR500</h3>
+            <p class="product-desc-short">L'allié idéal pour commencer l'aventure musicale. Robuste, fiable et au son généreux.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="old-price">490 €</span>
+                390 €
+              </div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center; margin-top:3rem;">
+        <a href="catalog.html" class="btn btn-outline">Voir tout le catalogue →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════ -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">✦ Avis Clients</span>
+        <h2>Ce Que Disent les Musiciens</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            La Bach Stradivarius que j'ai achetée a transformé mon jeu. Un son d'une richesse incroyable, chaque note vibre avec une âme propre.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MK</div>
+            <div>
+              <div class="author-name">Mehdi K.</div>
+              <div class="author-role">Trompettiste de jazz, Lyon</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            Service exceptionnel et livraison ultra soignée. La Yamaha est arrivée dans un état parfait. Je recommande vivement à tous les musiciens.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SB</div>
+            <div>
+              <div class="author-name">Sophie B.</div>
+              <div class="author-role">Première trompette, Opéra de Paris</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            J'ai offert la Jupiter JTR500 à mon fils de 12 ans. Il progresse à vue d'œil. La qualité pour le prix est franchement imbattable.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AR</div>
+            <div>
+              <div class="author-name">Ahmed R.</div>
+              <div class="author-role">Parent d'élève, Toulouse</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       NEWSLETTER
+  ═══════════════════════════════════════ -->
+  <section class="newsletter-section">
+    <div class="container">
+      <span class="section-label">✦ Newsletter</span>
+      <h2>Restez dans la Note</h2>
+      <p>Nouveautés, offres exclusives et conseils de nos experts — directement dans votre boîte mail.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="votre@email.com" required />
+        <button type="submit">S'abonner</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="logo-icon">🎺</span>
+          Wassim's Trumpet
+        </div>
+        <p>
+          Depuis 2009, nous mettons notre passion de la trompette au service des musiciens français.
+          Qualité, expertise et amour de la musique.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="catalog.html">Catalogue</a></li>
+          <li><a href="cart.html">Panier</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Catégories</h4>
+        <ul>
+          <li><a href="catalog.html?filter=jazz">Jazz & Blues</a></li>
+          <li><a href="catalog.html?filter=classique">Classique</a></li>
+          <li><a href="catalog.html?filter=debutant">Débutants</a></li>
+          <li><a href="catalog.html?filter=accessoires">Accessoires</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Livraison & Retours</a></li>
+          <li><a href="#">Garanties</a></li>
+          <li><a href="#">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 <span>Wassim's Trumpet</span>. Tous droits réservés.</p>
+      <p>Fait avec <span>♪</span> et passion musicale.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    function handleNewsletter(e) {
+      e.preventDefault();
+      showToast('🎵 Inscription confirmée ! Bienvenue dans la communauté.', 'success');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

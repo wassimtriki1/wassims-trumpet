@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contactez Wassim's Trumpet — Conseils, commandes, questions sur nos instruments." />
+  <title>Contact — Wassim's Trumpet</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🎺</span>
+      Wassim's Trumpet
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="catalog.html">Catalogue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html">
+        <button class="cart-btn">
+          🛒 Panier
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+      </a>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- PAGE TITLE -->
+  <div class="page-title-hero">
+    <span class="section-label">✦ Parlons Musique</span>
+    <h1>Contactez-Nous</h1>
+    <div class="gold-divider"></div>
+    <p>Notre équipe de passionnés est là pour vous guider vers l'instrument de vos rêves.</p>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section style="padding:4rem 2rem 5rem;">
+    <div class="contact-section">
+
+      <!-- Info -->
+      <div class="contact-info">
+        <h2>Nous Sommes à Votre Écoute</h2>
+        <p>
+          Chez Wassim's Trumpet, nous croyons que choisir son instrument est une expérience unique et personnelle.
+          Notre équipe de musiciens professionnels vous accompagne dans chaque étape de votre parcours musical.
+        </p>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Adresse</strong>
+              <span>12 Rue de la Trompette, 75008 Paris, France</span>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Téléphone</strong>
+              <span>+33 1 23 45 67 89</span>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <span>contact@wassims-trumpet.fr</span>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Horaires</strong>
+              <span>Lun – Sam : 10h00 – 19h00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social -->
+        <div class="contact-social">
+          <div class="social-btn" title="Instagram" onclick="showToast('Instagram bientôt disponible !', 'info')">📸</div>
+          <div class="social-btn" title="Facebook" onclick="showToast('Facebook bientôt disponible !', 'info')">👍</div>
+          <div class="social-btn" title="YouTube" onclick="showToast('YouTube bientôt disponible !', 'info')">▶️</div>
+          <div class="social-btn" title="Twitter" onclick="showToast('Twitter bientôt disponible !', 'info')">🐦</div>
+        </div>
+
+        <!-- Map placeholder -->
+        <div style="
+          margin-top:2.5rem;
+          background:var(--surface);
+          border:1px solid var(--border);
+          border-radius:var(--radius-lg);
+          height:200px;
+          display:flex;
+          flex-direction:column;
+          align-items:center;
+          justify-content:center;
+          gap:0.75rem;
+          color:var(--text-muted);
+          font-size:.9rem;
+        ">
+          <span style="font-size:2.5rem;">🗺️</span>
+          <span>12 Rue de la Trompette, Paris 8ème</span>
+          <span style="font-size:.78rem;opacity:.6;">Carte interactive — à configurer</span>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-wrapper">
+        <h3 style="margin-bottom:1.5rem;font-size:1.3rem;">Envoyez-nous un Message</h3>
+
+        <form id="contact-form" onsubmit="handleContact(event)" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">Prénom *</label>
+              <input type="text" id="first-name" name="firstName" placeholder="Wassim" required />
+            </div>
+            <div class="form-group">
+              <label for="last-name">Nom *</label>
+              <input type="text" id="last-name" name="lastName" placeholder="Dupont" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Adresse Email *</label>
+            <input type="email" id="email" name="email" placeholder="wassim@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+33 6 XX XX XX XX" />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Sujet *</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>Choisissez un sujet</option>
+              <option value="conseil">Conseil d'achat</option>
+              <option value="commande">Suivi de commande</option>
+              <option value="retour">Retour / Remboursement</option>
+              <option value="garantie">Garantie / SAV</option>
+              <option value="partenariat">Partenariat / Pro</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre demande en détail..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label style="display:flex;align-items:flex-start;gap:.6rem;cursor:pointer;flex-direction:row;">
+              <input type="checkbox" id="newsletter-opt" style="width:auto;margin-top:3px;accent-color:var(--gold);" />
+              <span style="font-size:.85rem;font-weight:400;color:var(--text-muted);">
+                Je souhaite recevoir les actualités et offres de Wassim's Trumpet
+              </span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;font-size:1rem;padding:.9rem;">
+            Envoyer le Message 🎺
+          </button>
+
+          <p style="font-size:.8rem;color:var(--text-muted);margin-top:1rem;text-align:center;">
+            🔒 Vos données sont protégées et ne seront jamais partagées.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ MINI -->
+  <section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:4rem 2rem;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">✦ FAQ</span>
+        <h2>Questions Fréquentes</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:1rem;">
+        <div class="faq-item" style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
+          <button onclick="toggleFaq(this)" style="width:100%;background:none;border:none;color:var(--text);padding:1.25rem 1.5rem;text-align:left;font-family:var(--font-heading);font-size:1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            Proposez-vous des essais d'instruments ?
+            <span class="faq-icon" style="color:var(--gold);font-size:1.2rem;transition:transform .3s">+</span>
+          </button>
+          <div class="faq-body" style="display:none;padding:0 1.5rem 1.25rem;color:var(--text-muted);font-size:.92rem;line-height:1.7;">
+            Oui ! Vous pouvez essayer tous nos instruments dans notre showroom parisien sur rendez-vous.
+            Nos experts musiciens vous accompagnent lors de l'essai. Pour prendre rendez-vous, utilisez le formulaire ci-dessus ou appelez-nous directement.
+          </div>
+        </div>
+
+        <div class="faq-item" style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
+          <button onclick="toggleFaq(this)" style="width:100%;background:none;border:none;color:var(--text);padding:1.25rem 1.5rem;text-align:left;font-family:var(--font-heading);font-size:1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            Quels sont les délais de livraison ?
+            <span class="faq-icon" style="color:var(--gold);font-size:1.2rem;transition:transform .3s">+</span>
+          </button>
+          <div class="faq-body" style="display:none;padding:0 1.5rem 1.25rem;color:var(--text-muted);font-size:.92rem;line-height:1.7;">
+            Pour la France métropolitaine : 3 à 5 jours ouvrés. Chaque instrument est emballé avec soin et assuré pendant le transport.
+            La livraison est offerte pour toute commande supérieure à 500 €.
+          </div>
+        </div>
+
+        <div class="faq-item" style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
+          <button onclick="toggleFaq(this)" style="width:100%;background:none;border:none;color:var(--text);padding:1.25rem 1.5rem;text-align:left;font-family:var(--font-heading);font-size:1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            Puis-je retourner un instrument qui ne me convient pas ?
+            <span class="faq-icon" style="color:var(--gold);font-size:1.2rem;transition:transform .3s">+</span>
+          </button>
+          <div class="faq-body" style="display:none;padding:0 1.5rem 1.25rem;color:var(--text-muted);font-size:.92rem;line-height:1.7;">
+            Absolument. Vous bénéficiez d'un droit de retour de 30 jours sans aucune justification.
+            L'instrument doit être retourné dans son état d'origine avec tous les accessoires. Le remboursement est effectué sous 5 jours ouvrés.
+          </div>
+        </div>
+
+        <div class="faq-item" style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;">
+          <button onclick="toggleFaq(this)" style="width:100%;background:none;border:none;color:var(--text);padding:1.25rem 1.5rem;text-align:left;font-family:var(--font-heading);font-size:1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;">
+            Proposez-vous des paiements en plusieurs fois ?
+            <span class="faq-icon" style="color:var(--gold);font-size:1.2rem;transition:transform .3s">+</span>
+          </button>
+          <div class="faq-body" style="display:none;padding:0 1.5rem 1.25rem;color:var(--text-muted);font-size:.92rem;line-height:1.7;">
+            Oui ! Pour toute commande supérieure à 300 €, nous proposons un paiement en 3 ou 6 fois sans frais via notre partenaire bancaire.
+            Cette option est disponible lors du processus de commande.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo"><span class="logo-icon">🎺</span> Wassim's Trumpet</div>
+        <p>Depuis 2009, nous mettons notre passion de la trompette au service des musiciens français.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="catalog.html">Catalogue</a></li>
+          <li><a href="cart.html">Panier</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Catégories</h4>
+        <ul>
+          <li><a href="catalog.html">Jazz & Blues</a></li>
+          <li><a href="catalog.html">Classique</a></li>
+          <li><a href="catalog.html">Débutants</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Livraison & Retours</a></li>
+          <li><a href="#">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>Wassim's Trumpet</span>. Tous droits réservés.</p>
+      <p>Fait avec <span>♪</span> et passion musicale.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container"></div>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    function handleContact(e) {
+      e.preventDefault();
+      const form = e.target;
+      const firstName = form.querySelector('#first-name').value.trim();
+      const email = form.querySelector('#email').value.trim();
+      const subject = form.querySelector('#subject').value;
+      const message = form.querySelector('#message').value.trim();
+
+      if (!firstName || !email || !subject || !message) {
+        showToast('Veuillez remplir tous les champs obligatoires.', 'error');
+        return;
+      }
+
+      // Simulate submission
+      const btn = form.querySelector('button[type="submit"]');
+      btn.textContent = 'Envoi en cours...';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        showToast(`🎺 Merci ${firstName} ! Votre message a bien été envoyé. Nous vous répondrons sous 24h.`, 'success', 5000);
+        form.reset();
+        btn.textContent = 'Envoyer le Message 🎺';
+        btn.disabled = false;
+      }, 1500);
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const body = item.querySelector('.faq-body');
+      const icon = btn.querySelector('.faq-icon');
+      const isOpen = body.style.display !== 'none';
+
+      // Close all
+      document.querySelectorAll('.faq-body').forEach(b => b.style.display = 'none');
+      document.querySelectorAll('.faq-icon').forEach(i => { i.textContent = '+'; i.style.transform = ''; });
+
+      if (!isOpen) {
+        body.style.display = 'block';
+        icon.textContent = '−';
+        icon.style.transform = 'rotate(0deg)';
+      }
+    }
+  </script>
+</body>
+</html>

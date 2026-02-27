@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Catalogue complet de trompettes — Jazz, classique, débutant. Wassim's Trumpet." />
+  <title>Catalogue — Wassim's Trumpet</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🎺</span>
+      Wassim's Trumpet
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="catalog.html">Catalogue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html">
+        <button class="cart-btn">
+          🛒 Panier
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+      </a>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- PAGE TITLE -->
+  <div class="page-title-hero">
+    <span class="section-label">✦ Notre Collection</span>
+    <h1>Catalogue de Trompettes</h1>
+    <div class="gold-divider"></div>
+    <p>Des instruments sélectionnés pour leur excellence sonore — pour chaque musicien, chaque niveau, chaque style.</p>
+  </div>
+
+  <!-- CATALOG -->
+  <section class="catalog-section" style="padding-top:3rem;">
+    <div class="container">
+
+      <!-- Filters -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="jazz">Jazz & Blues</button>
+        <button class="filter-btn" data-filter="classique">Classique</button>
+        <button class="filter-btn" data-filter="debutant">Débutants</button>
+        <button class="filter-btn" data-filter="vintage">Vintage</button>
+        <button class="filter-btn" data-filter="accessoires">Accessoires</button>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- 1 -->
+        <div class="product-card" data-category="jazz" data-product-id="1"
+             data-product='{"id":1,"name":"Bach Stradivarius 37","price":2490,"emoji":"🎺","category":"Jazz"}'>
+          <span class="product-badge badge-bestseller">Best-seller</span>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Jazz / Professionnel</div>
+            <h3 class="product-name">Bach Stradivarius 37</h3>
+            <p class="product-desc-short">La référence absolue du jazz. Alliage d'argent et de laiton pour un son chaud et profond, plébiscité par Miles Davis lui-même.</p>
+            <div class="product-footer">
+              <div class="product-price">2 490 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card" data-category="classique" data-product-id="2"
+             data-product='{"id":2,"name":"Yamaha YTR-8335","price":1890,"emoji":"🎺","category":"Classique"}'>
+          <span class="product-badge badge-new">Nouveau</span>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Classique / Orchestre</div>
+            <h3 class="product-name">Yamaha YTR-8335</h3>
+            <p class="product-desc-short">Précision japonaise pour les orchestres philharmoniques. Intonation parfaite, projection exceptionnelle et finition argentée.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="old-price">2 100 €</span>
+                1 890 €
+              </div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="product-card" data-category="debutant" data-product-id="3"
+             data-product='{"id":3,"name":"Jupiter JTR500","price":390,"emoji":"🎺","category":"Débutant"}'>
+          <span class="product-badge badge-promo">Promo</span>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Débutant / Initiation</div>
+            <h3 class="product-name">Jupiter JTR500</h3>
+            <p class="product-desc-short">L'allié idéal pour débuter la trompette. Corps en laiton, finition laquée or, livrée avec étui et embouchure.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="old-price">490 €</span>
+                390 €
+              </div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="product-card" data-category="jazz" data-product-id="4"
+             data-product='{"id":4,"name":"Conn Vintage One","price":3200,"emoji":"🎺","category":"Jazz"}'>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Jazz / Haut de Gamme</div>
+            <h3 class="product-name">Conn Vintage One</h3>
+            <p class="product-desc-short">Son vintage authentique, plaqué argent bruni. L'instrument des clubs de jazz parisiens de légende.</p>
+            <div class="product-footer">
+              <div class="product-price">3 200 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="product-card" data-category="classique" data-product-id="5"
+             data-product='{"id":5,"name":"Schilke B5","price":2850,"emoji":"🎺","category":"Classique"}'>
+          <span class="product-badge badge-new">Nouveau</span>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Classique / Solo</div>
+            <h3 class="product-name">Schilke B5</h3>
+            <p class="product-desc-short">Fabriquée à la main à Chicago. Timbre cristallin idéal pour les récitals et la musique de chambre.</p>
+            <div class="product-footer">
+              <div class="product-price">2 850 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="product-card" data-category="vintage" data-product-id="6"
+             data-product='{"id":6,"name":"King Super 20","price":1600,"emoji":"🎺","category":"Vintage"}'>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Vintage / Collection</div>
+            <h3 class="product-name">King Super 20 (1965)</h3>
+            <p class="product-desc-short">Pièce de collection entièrement révisée. Utilisée par les grands jazzmen des années 60. État remarquable.</p>
+            <div class="product-footer">
+              <div class="product-price">1 600 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="product-card" data-category="debutant" data-product-id="7"
+             data-product='{"id":7,"name":"Yamaha YTR-2330","price":650,"emoji":"🎺","category":"Débutant"}'>
+          <div class="product-image"><span class="trumpet-emoji">🎺</span></div>
+          <div class="product-info">
+            <div class="product-category">Débutant / Intermédiaire</div>
+            <h3 class="product-name">Yamaha YTR-2330</h3>
+            <p class="product-desc-short">La référence entrée de gamme Yamaha. Ergonomie soignée et facilité de jeu pour les conservatoires.</p>
+            <div class="product-footer">
+              <div class="product-price">650 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="product-card" data-category="accessoires" data-product-id="8"
+             data-product='{"id":8,"name":"Étui Cuir Premium","price":189,"emoji":"🎒","category":"Accessoires"}'>
+          <div class="product-image"><span class="trumpet-emoji" style="font-size:3.5rem;">🎒</span></div>
+          <div class="product-info">
+            <div class="product-category">Accessoires / Protection</div>
+            <h3 class="product-name">Étui Cuir Premium</h3>
+            <p class="product-desc-short">Étui en cuir véritable avec intérieur velours bordeaux. Protection absolue pour vos tournées.</p>
+            <div class="product-footer">
+              <div class="product-price">189 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="product-card" data-category="jazz" data-product-id="9"
+             data-product='{"id":9,"name":"Sourdine Jazz Cup","price":45,"emoji":"🔇","category":"Accessoires"}'>
+          <div class="product-image"><span class="trumpet-emoji" style="font-size:3.5rem;">🔇</span></div>
+          <div class="product-info">
+            <div class="product-category">Accessoires / Jazz</div>
+            <h3 class="product-name">Sourdine Jazz Cup</h3>
+            <p class="product-desc-short">Sourdine cup professionnelle en aluminium anodisé. Pour ce son Harmon si reconnaissable des clubs de jazz.</p>
+            <div class="product-footer">
+              <div class="product-price">45 €</div>
+              <button class="add-cart-btn" data-add-cart title="Ajouter au panier">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container">
+      <span class="section-label">✦ Newsletter</span>
+      <h2>Restez dans la Note</h2>
+      <p>Nouveautés, offres exclusives et conseils de nos experts.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="votre@email.com" required />
+        <button type="submit">S'abonner</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo"><span class="logo-icon">🎺</span> Wassim's Trumpet</div>
+        <p>Depuis 2009, nous mettons notre passion de la trompette au service des musiciens français.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="catalog.html">Catalogue</a></li>
+          <li><a href="cart.html">Panier</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Catégories</h4>
+        <ul>
+          <li><a href="catalog.html?filter=jazz">Jazz & Blues</a></li>
+          <li><a href="catalog.html?filter=classique">Classique</a></li>
+          <li><a href="catalog.html?filter=debutant">Débutants</a></li>
+          <li><a href="catalog.html?filter=accessoires">Accessoires</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Livraison & Retours</a></li>
+          <li><a href="#">Garanties</a></li>
+          <li><a href="#">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>Wassim's Trumpet</span>. Tous droits réservés.</p>
+      <p>Fait avec <span>♪</span> et passion musicale.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container"></div>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    function handleNewsletter(e) {
+      e.preventDefault();
+      showToast('🎵 Inscription confirmée !', 'success');
+      e.target.reset();
+    }
+
+    // Apply URL filter on load
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const filter = params.get('filter');
+      if (filter) {
+        const btn = document.querySelector(`.filter-btn[data-filter="${filter}"]`);
+        if (btn) btn.click();
+      }
+    });
+  </script>
+</body>
+</html>

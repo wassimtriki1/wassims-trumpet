@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panier — Wassim's Trumpet</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🎺</span>
+      Wassim's Trumpet
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="catalog.html">Catalogue</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html">
+        <button class="cart-btn">
+          🛒 Panier
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+      </a>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- PAGE TITLE -->
+  <div class="page-title-hero">
+    <span class="section-label">✦ Mon Panier</span>
+    <h1>Votre Sélection</h1>
+    <div class="gold-divider"></div>
+    <p>Révisez vos choix avant de passer à la caisse.</p>
+  </div>
+
+  <!-- CART -->
+  <section style="padding:3rem 2rem 5rem;">
+    <div class="cart-section" id="cart-wrapper">
+
+      <!-- Items -->
+      <div>
+        <div id="cart-items-container">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Summary -->
+      <div class="order-summary" id="order-summary">
+        <h3>Récapitulatif</h3>
+
+        <div class="summary-row">
+          <span>Sous-total</span>
+          <span id="summary-subtotal">0 €</span>
+        </div>
+        <div class="summary-row">
+          <span>Livraison</span>
+          <span id="summary-shipping" style="color:var(--success)">Offerte</span>
+        </div>
+        <div class="summary-row">
+          <span>TVA (20%)</span>
+          <span id="summary-tva">0 €</span>
+        </div>
+
+        <div class="summary-total">
+          <span>Total TTC</span>
+          <span class="total-amount" id="summary-total">0 €</span>
+        </div>
+
+        <!-- Promo -->
+        <div class="promo-code">
+          <label style="font-size:.82rem;color:var(--text-muted);margin-bottom:.4rem;display:block;">Code promo</label>
+          <div class="promo-input">
+            <input type="text" id="promo-input" placeholder="JAZZ2024" />
+            <button class="btn btn-dark" onclick="applyPromo()" style="padding:.6rem 1rem;font-size:.82rem;">
+              Appliquer
+            </button>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" style="width:100%;font-size:1rem;padding:.9rem;" onclick="checkout()">
+          Passer la commande →
+        </button>
+
+        <div style="margin-top:1rem;text-align:center;">
+          <a href="catalog.html" style="font-size:.85rem;color:var(--text-muted);">
+            ← Continuer mes achats
+          </a>
+        </div>
+
+        <div style="display:flex;justify-content:center;gap:1rem;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--border);">
+          <span style="font-size:1.5rem;" title="Visa">💳</span>
+          <span style="font-size:1.5rem;" title="PayPal">🅿️</span>
+          <span style="font-size:1.5rem;" title="Sécurisé">🔒</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo"><span class="logo-icon">🎺</span> Wassim's Trumpet</div>
+        <p>Depuis 2009, nous mettons notre passion de la trompette au service des musiciens français.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="catalog.html">Catalogue</a></li>
+          <li><a href="cart.html">Panier</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="#">Livraison</a></li>
+          <li><a href="#">Retours</a></li>
+          <li><a href="#">Mentions légales</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Nous écrire</a></li>
+          <li><a href="#">+33 1 23 45 67 89</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>Wassim's Trumpet</span>. Tous droits réservés.</p>
+      <p>Fait avec <span>♪</span> et passion musicale.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container"></div>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    function formatPrice(n) {
+      return n.toLocaleString('fr-FR', { minimumFractionDigits: 2 }) + ' €';
+    }
+
+    function renderCart() {
+      const items = CartManager.getItems();
+      const container = document.getElementById('cart-items-container');
+
+      if (!items.length) {
+        container.innerHTML = `
+          <div class="cart-empty">
+            <div class="empty-icon">🎺</div>
+            <h3>Votre panier est vide</h3>
+            <p>Aucune trompette sélectionnée pour le moment.</p>
+            <a href="catalog.html" class="btn btn-primary">Découvrir le catalogue</a>
+          </div>`;
+        updateSummary(0);
+        return;
+      }
+
+      container.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+          <h3 style="font-size:1.1rem;">${items.length} article${items.length > 1 ? 's' : ''} dans votre panier</h3>
+          <button onclick="clearAll()" style="background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:.85rem;transition:color .3s;" onmouseover="this.style.color='var(--danger)'" onmouseout="this.style.color='var(--text-muted)'">
+            🗑 Vider le panier
+          </button>
+        </div>
+        <div class="cart-items-list">
+          ${items.map(item => `
+            <div class="cart-item" id="item-${item.id}">
+              <div class="cart-item-image">${item.emoji || '🎺'}</div>
+              <div class="cart-item-info">
+                <div class="cart-item-name">${item.name}</div>
+                <div class="cart-item-variant">${item.category || ''}</div>
+                <div class="cart-item-controls">
+                  <div class="quantity-selector" style="border-color:var(--border)">
+                    <button class="qty-btn" onclick="changeItemQty(${item.id}, -1)">−</button>
+                    <input class="qty-input" type="number" value="${item.qty}" min="1" max="10"
+                           onchange="setItemQty(${item.id}, this.value)" />
+                    <button class="qty-btn" onclick="changeItemQty(${item.id}, 1)">+</button>
+                  </div>
+                  <button class="remove-btn" onclick="removeItem(${item.id})" title="Supprimer">🗑</button>
+                </div>
+              </div>
+              <div class="cart-item-price">${formatPrice(item.price * item.qty)}</div>
+            </div>
+          `).join('')}
+        </div>`;
+
+      const subtotal = CartManager.getSubtotal();
+      updateSummary(subtotal);
+    }
+
+    function updateSummary(subtotal) {
+      const tva = subtotal * 0.2;
+      document.getElementById('summary-subtotal').textContent = formatPrice(subtotal);
+      document.getElementById('summary-tva').textContent = formatPrice(tva);
+      document.getElementById('summary-total').textContent = formatPrice(subtotal + tva);
+      document.getElementById('summary-shipping').textContent = subtotal >= 500 ? 'Offerte ✓' : '15 €';
+      document.getElementById('summary-shipping').style.color = subtotal >= 500 ? 'var(--success)' : 'var(--text)';
+    }
+
+    function changeItemQty(id, delta) {
+      const items = CartManager.getItems();
+      const item = items.find(i => i.id === id);
+      if (item) {
+        const newQty = item.qty + delta;
+        if (newQty <= 0) {
+          CartManager.removeItem(id);
+        } else {
+          CartManager.updateQty(id, newQty);
+        }
+      }
+      renderCart();
+    }
+
+    function setItemQty(id, val) {
+      const qty = parseInt(val);
+      if (qty > 0) {
+        CartManager.updateQty(id, qty);
+      } else {
+        CartManager.removeItem(id);
+      }
+      renderCart();
+    }
+
+    function removeItem(id) {
+      CartManager.removeItem(id);
+      showToast('Article retiré du panier', 'info');
+      renderCart();
+    }
+
+    function clearAll() {
+      if (confirm('Vider tout le panier ?')) {
+        CartManager.clearCart();
+        renderCart();
+        showToast('Panier vidé', 'info');
+      }
+    }
+
+    function applyPromo() {
+      const code = document.getElementById('promo-input').value.trim().toUpperCase();
+      const valid = ['JAZZ2024', 'TRUMPET10', 'WASSIM'];
+      if (valid.includes(code)) {
+        showToast(`🎉 Code "${code}" appliqué ! -10% sur votre commande.`, 'success');
+      } else {
+        showToast('Code promo invalide ou expiré.', 'error');
+      }
+    }
+
+    function checkout() {
+      const items = CartManager.getItems();
+      if (!items.length) {
+        showToast('Votre panier est vide !', 'error');
+        return;
+      }
+      showToast('🎺 Commande en cours de traitement... Merci pour votre achat !', 'success', 5000);
+      setTimeout(() => {
+        CartManager.clearCart();
+        renderCart();
+      }, 2000);
+    }
+
+    document.addEventListener('DOMContentLoaded', renderCart);
+  </script>
+</body>
+</html>
