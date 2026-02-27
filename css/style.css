@@ -1481,6 +1481,131 @@ section { padding: 5rem 2rem; }
 }
 
 /* =========================================
+   FOUNDER PHOTO — HERO
+   ========================================= */
+.hero-founder-display {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.founder-photo-frame {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid rgba(212, 175, 55, 0.45);
+  box-shadow:
+    0 0 0 6px rgba(212, 175, 55, 0.08),
+    0 0 60px rgba(212, 175, 55, 0.18),
+    0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.founder-photo-frame .founder-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.founder-photo-frame:hover .founder-photo {
+  transform: scale(1.04);
+}
+
+.founder-photo-frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 55%, rgba(0, 0, 0, 0.65));
+  z-index: 1;
+  pointer-events: none;
+}
+
+.founder-photo-overlay {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  right: 1.25rem;
+  z-index: 2;
+  text-align: left;
+}
+
+.founder-photo-overlay .featured-badge {
+  margin-bottom: 0.4rem;
+}
+
+.founder-photo-overlay h3 {
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 0.2rem;
+}
+
+.founder-photo-overlay span {
+  font-size: 0.82rem;
+  color: var(--gold-light);
+  opacity: 0.9;
+}
+
+/* =========================================
+   FOUNDER CARD — CONTACT PAGE
+   ========================================= */
+.founder-card-contact {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  background: linear-gradient(135deg, var(--surface), var(--surface-2));
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.08);
+}
+
+.founder-avatar-contact {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid var(--gold);
+  flex-shrink: 0;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.founder-card-contact strong {
+  display: block;
+  color: var(--text);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.founder-card-contact .founder-role {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.founder-card-contact .founder-quote {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* =========================================
    RESPONSIVE
    ========================================= */
 @media (max-width: 1024px) {
